@@ -1,0 +1,10 @@
+{
+    "redirects": [
+      {
+        "source": "/(.*)",
+        "destination": "https://github.com/tecnopulsar",
+        "permanent": true
+      }
+    ]
+  }
+  
